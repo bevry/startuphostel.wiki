@@ -34,7 +34,7 @@ Yes and no. You will be able to participate online, but the experience will be m
 
 ### I can't be bothered sorting out my own food, accommodation, etc. Can you do it for me?
 
-While you do have the option of doing it all yourself, we can book and arrange everything for you. It is *currently* planned at $8,000 for a six month package that includes the arrangements and costs for your food, transport, accommodation, electricity and internet. If you can't afford this, then do get in touch, we may be able to work something out.
+While you do have the option of doing it all yourself, we can book and arrange everything for you. It is *currently* planned at $8,000 for a six month package that includes the arrangements and costs for your food, transport, accommodation, electricity and internet. If you can't afford this, then do get in touch, we may be able to work something out. We're also working on 2 week, 1 month, 3 three month packages.
 
 ### What will the venue be like?
 
@@ -58,7 +58,7 @@ The **monthly routine** will involve occasional guest lectures on topics ranging
 
 ### Contracts and intellectual property
 
-There are none, however we hope that you'd utilise the time to spread your knowledge, and not sure anyone.
+There are none, however we hope that you'd utilise the time to spread your knowledge, and not sue anyone.
 
 ### AWESOME! I have feedback, or more questions
 
@@ -68,7 +68,7 @@ Sweet, add them to the bottom! Or email us at hackathon@bevry.me and we'll get i
 
 Sweet, we'd love to talk. Definitely email us then at hackathon@bevry.me :-)
 
-### Recap.
+## Recap.
 
 The Bevry hackathon is a completely free hackathon, where the only expenses are your living expenses, ones which can handle for you in one of our purchasable packages. It runs 365 days a year, and anyone can attend, anyone can also run it in their own city and we can work together and collaborate on that. It is focused at hacking on things, creating things, and becoming the best people we can be, in all areas of our life. It is planned to launch in Bali in July, 2011 and hosted by Benjamin Lupton the founder of Bevry. If you'd like to attend or want more info, add your details/questions below, or email hackathon@bevry.me for more information. This is our dream, and we'd love if we could spend it with you. Thanks, we love you.
 
