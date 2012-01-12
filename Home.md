@@ -75,7 +75,7 @@ The Bevry hackathon is a completely free hackathon, where the only expenses are 
 
 ## Sign Up!
 
-### Confirmed
+### Confirmed: We're locked in as attending
 
 These are the people who have been confirmed by Bevry to be attending! Woot woot.
 
@@ -83,13 +83,13 @@ These are the people who have been confirmed by Bevry to be attending! Woot woot
 - Helen Lupton - h@lupton.cc - Benjamin's very supportive wife :-)
 - ...
 
-### I may actually want to do this... Get in contact with me!
+### Interested: I may actually want to do this... Get in contact with me!
 
 This list is for those who are interested in attending the hackathon, and would like a follow-up email/call from Bevry. Be sure to list your name, email, and a brief bio of your awesomeness.
 
 - ...
 
-### Nifty idea, but I need more information, keep me posted!
+### Subscribe: Nifty idea, but I need more information, keep me posted!
 
 This list is for anyone who isn't sure yet, but would like us to keep them posted with news and updates. Be sure to list your name, email, and a brief bio of your awesomeness.
 
