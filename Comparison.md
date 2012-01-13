@@ -1,4 +1,4 @@
-Use this page to list anything related to the Bevry Hackathon, with a very brief description of it's key differences.
+Use this page to list anything related to the Bevry Hackathon, with a very brief description of its key differences.
 
 - [Bevry Hackathon](https://github.com/bevry/hackathon/wiki) - bali, non stop, optional routine, unlimited people, free no contract, accommodation packages available
 - [HackerSchool](http://www.hackerschool.com/) - new york, 3 month blocks twice a year, semi-optional routine, limited to 25 experienced programmers, free with contract?, accommodation handled yourself
