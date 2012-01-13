@@ -101,4 +101,6 @@ This list is for anyone who isn't sure yet, but would like us to keep them poste
 
 Got any ideas, comments, questions, anything? Add them below.
 
+- Compare it to other incubators and programs - [done on the Comparison Page](https://github.com/bevry/hackathon/wiki/Comparison)
+
 - THIS IS THE BEST THING EVER!!!! WOOOO!!!!
