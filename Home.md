@@ -34,7 +34,7 @@ Yes and no. You will be able to participate online, but the experience will be m
 
 ### I can't be bothered sorting out my own food, accommodation, etc. Can you do it for me?
 
-While you do have the option of doing it all yourself, we can book and arrange everything for you. This includes the arrangements and costs for your food, transport, accommodation, electricity, and internet. Packages are currently estimated at $8,000 for 6 months, $5,000 for 3 months, $3,000 for 1 month, and $2,000 for 2 weeks or less. If you can't afford this, then do get in touch, we may be able to work something out. _Note, these arrangements are still in planning and are subject to change._
+While you do have the option of doing it all yourself, we can book and arrange everything for you. This includes the arrangements and costs for your food, transport, accommodation, electricity, and internet - as well as any special events being held during that time, including adventures, guest speakers, and trainings. Packages are currently estimated at $8,000 for 6 months, $5,000 for 3 months, $3,000 for 1 month, and $2,000 for 2 weeks or less. If you can't afford this, then do get in touch, we may be able to work something out. _Note, these arrangements are still in planning and are subject to change - they are also highly dependent on **your** feedback, so we'd love to know how we can make arranges that suit **you** - let us know at hackathon@bevry.me - thanks!_
 
 
 ### What will the venue be like?
@@ -44,7 +44,7 @@ This is highly dependent on the amount and type of people attending. We are curr
 - booking out an entire hotel, which includes it's own swimming pool, bar, meeting rooms, and office space
 - going backpacker style, and utilising nearby facilities instead
 
-We'd love your feedback on this.
+We'd love **your** feedback on this - hackathon@bevry.me
 
 
 ### What will the hackathon days be like?
