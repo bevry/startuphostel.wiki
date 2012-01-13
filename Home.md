@@ -71,7 +71,7 @@ Sweet, we'd love to talk. Definitely email us then at hackathon@bevry.me :-)
 
 ## Recap
 
-The Bevry hackathon is a completely free hackathon, where the only expenses are your living expenses, ones which can handle for you in one of our purchasable packages. It runs 365 days a year, and anyone can attend, anyone can also run it in their own city and we can work together and collaborate on that. It is focused at hacking on things, creating things, and becoming the best people we can be, in all areas of our life. It is planned to launch in Bali in July, 2011 and hosted by Benjamin Lupton the founder of Bevry. If you'd like to attend or want more info, add your details/questions below, or email hackathon@bevry.me for more information. This is our dream, and we'd love if we could spend it with you. Thanks, we love you.
+The Bevry hackathon is a completely free hackathon, where the only expenses are your living expenses, expenses which we can handle for you in one of our purchasable packages. It runs 365 days a year, and anyone can attend, anyone can also run it in their own city and we can work together and collaborate on that. It is focused at hacking on things, creating things, and becoming the best people we can possibly be - in all areas of our life. It is planned to launch in Bali in July, 2012 and hosted by Benjamin Lupton the founder of Bevry. If you'd like to attend or want more info, add your details/questions below, or email hackathon@bevry.me for more information. This is our dream, and we'd love if we could spend it with you. Thanks, we love you.
 
 
 ## Sign Up!
