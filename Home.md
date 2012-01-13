@@ -103,4 +103,6 @@ Got any ideas, comments, questions, anything? Add them below.
 
 - Compare it to other incubators and programs - [done on the Comparison Page](https://github.com/bevry/hackathon/wiki/Comparison)
 
+- What on earth inspired you to do this? - [see the Inspiration Page](https://github.com/bevry/hackathon/wiki/Inspiration)
+
 - THIS IS THE BEST THING EVER!!!! WOOOO!!!!
