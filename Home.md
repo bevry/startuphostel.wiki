@@ -79,7 +79,7 @@ The Bevry hackathon is a completely free hackathon, where the only expenses are 
 
 These are the people who have been confirmed by Bevry to be attending! Woot woot.
 
-- Benjamin Lupton - b@lupton.cc - Founder of Bevry, Creator of several popular open-source node.js, javascript, and jquery projects
+- [Benjamin Lupton](http://balupton.com) - b@lupton.cc - Founder of [Bevry](http://bevry.me), Creator of [several](https://github.com/balupton) popular open-source node.js, javascript, and jquery projects
 - Helen Lupton - h@lupton.cc - Benjamin's very supportive wife :-)
 - ...
 
