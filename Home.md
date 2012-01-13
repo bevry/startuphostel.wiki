@@ -34,7 +34,8 @@ Yes and no. You will be able to participate online, but the experience will be m
 
 ### I can't be bothered sorting out my own food, accommodation, etc. Can you do it for me?
 
-While you do have the option of doing it all yourself, we can book and arrange everything for you. It is *currently* planned at $8,000 for a six month package that includes the arrangements and costs for your food, transport, accommodation, electricity and internet. If you can't afford this, then do get in touch, we may be able to work something out. We're also working on 2 week, 1 month, 3 three month packages.
+While you do have the option of doing it all yourself, we can book and arrange everything for you. This includes the arrangements and costs for your food, transport, accommodation, electricity, and internet. Packages are currently estimated at $8,000 for 6 months, $5,000 for 3 months, $3,000 for 1 month, and $2,000 for 2 weeks or less. If you can't afford this, then do get in touch, we may be able to work something out. _Note, these arrangements are still in planning and are subject to change._
+
 
 ### What will the venue be like?
 
