@@ -87,8 +87,8 @@ These are the people who have been confirmed by Bevry to be attending! Woot woot
 
 This list is for those who are interested in attending the hackathon, and would like a follow-up email/call from Bevry. Be sure to list your name, email, and a brief bio of your awesomeness.
 
-- [Darcy Laycock](https://github.com/Sutto) - sutto@sutto.net - Ruby Developer from Perth Aus.
-- ...
+- [Darcy Laycock](https://github.com/Sutto) - sutto@sutto.net - ruby developer from Perth, Australia
+- An IT security guy, as well as a coffee-script, node.js, and life hacker
 
 ### Subscribe: Nifty idea, but I need more information, keep me posted!
 
