@@ -6,4 +6,6 @@ Use this page to list anything related to the Bevry Hackathon, with a very brief
 - [Appsterdam](http://www.appsterdam.com/) - amsterdam, focus on mobile apps, non stop, optional routine, unlimited people, free, accommodation handled yourself
 - [Y-Combinator](http://ycombinator.com/) - silicon valley, focus on startups, 3 month blocks twice a year, fixed routine, 25-100 ground-breaking startups, free, accommodation handled yourself ($5000 given for re-location costs)
 - [Founder Institute](http://fi.co/) - several major cities, focus on startups, 3 month blocks once a year, fixed routine, 30 or so ground-breaking startups, $1000+ costs with contracts, accommodation handled yourself
+- [Angel Hack](http://angelhack.com/) - boston and san francisco, focus on hacking, 3 days once a year, competition and pitch routine, unlimited people, free no contract, accommodation handled yourself
+- [Hacker Spaces](http://hackerspaces.org/wiki/List_of_Hacker_Spaces) - just lists places where people can hack collaboratively around the world
 - [Startup Bali](http://subali.org/) - bali, ???
