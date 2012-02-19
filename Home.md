@@ -61,9 +61,9 @@ The **monthly routine** will involve occasional guest lectures on topics ranging
 
 There are none, however we hope that you'd utilise the time to spread your knowledge, and not sue anyone.
 
-### AWESOME! I have feedback, or more questions
+### AWESOME! SIGN ME UP!
 
-Sweet, add them to the bottom! Or email us at hackathon@bevry.me and we'll get in touch :D
+FANSTASTIC! Call us on skype at `bevryme` or email us at hackathon@bevry.me and we'll get in touch! :D
 
 ### Dude, I'm in a position where I can seriously help you out
 
@@ -74,36 +74,23 @@ Sweet, we'd love to talk. Definitely email us then at hackathon@bevry.me :-)
 The Bevry hackathon is a completely free hackathon, where the only expenses are your living expenses, expenses which we can handle for you in one of our purchasable packages. It runs 365 days a year, and anyone can attend, anyone can also run it in their own city and we can work together and collaborate on that. It is focused at hacking on things, creating things, and becoming the best people we can possibly be - in all areas of our life. It is planned to launch in Bali in July, 2012 and hosted by Benjamin Lupton the founder of Bevry. If you'd like to attend or want more info, add your details/questions below, or email hackathon@bevry.me for more information. This is our dream, and we'd love if we could spend it with you. Thanks, we love you.
 
 
-## Sign Up!
+## Schedule
 
-### Confirmed: We're locked in as attending
+Can I get an up to date schedule on the exact arrangements of the hackathon as they happen? You sure can.
 
-These are the people who have been confirmed by Bevry to be attending! Woot woot.
-
-- [Benjamin Lupton](http://balupton.com) - b@lupton.cc - Founder of [Bevry](http://bevry.me), Creator of [several](https://github.com/balupton) popular open-source node.js, javascript, and jquery projects
-- Helen Lupton - h@lupton.cc - Benjamin's very supportive wife :-)
-- ...
-
-### Interested: I may actually want to do this... Get in contact with me!
-
-This list is for those who are interested in attending the hackathon, and would like a follow-up email/call from Bevry. Be sure to list your name, email, and a brief bio of your awesomeness.
-
-- [Darcy Laycock](https://github.com/Sutto) - sutto@sutto.net - ruby developer from Perth, Australia
-- An IT security guy, as well as a coffee-script, node.js, and life hacker
-
-### Subscribe: Nifty idea, but I need more information, keep me posted!
-
-This list is for anyone who isn't sure yet, but would like us to keep them posted with news and updates. Be sure to list your name, email, and a brief bio of your awesomeness.
-
-- ...
+- [HTML Link](https://www.google.com/calendar/b/0/embed?src=an1p5kulbsn9fjt72n16t9n7f0@group.calendar.google.com)
+- [iCal Link](https://www.google.com/calendar/ical/an1p5kulbsn9fjt72n16t9n7f0%40group.calendar.google.com/public/basic.ics)
 
 
-## Feedback!
+## Comparison
 
-Got any ideas, comments, questions, anything? Add them below.
+Can you please compare it to other incubators, hackathons and programs - so I know exactly what is different, and so I can make the best choice for myself. [Sounds like a great idea, so take a look at the Comparison Page for an up-to-date comparison with all the alternatives that we know about!](https://github.com/bevry/hackathon/wiki/Comparison)
 
-- Compare it to other incubators and programs - [done on the Comparison Page](https://github.com/bevry/hackathon/wiki/Comparison)
 
-- What on earth inspired you to do this? - [see the Inspiration Page](https://github.com/bevry/hackathon/wiki/Inspiration)
+## Inspiration
 
-- THIS IS THE BEST THING EVER!!!! WOOOO!!!!
+What on earth inspired you to do this? [A lot of things, you can see them all right here. Enjoy!](http://chill.com/balupton/collection/bevry-hackathon)
+
+## Closing/Feedback
+
+- THIS IS THE BEST THING EVER WOOO!!!
