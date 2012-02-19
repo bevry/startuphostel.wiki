@@ -83,14 +83,14 @@ Can I get an up to date schedule on the exact arrangements of the hackathon as t
 - [iCal Link](https://www.google.com/calendar/ical/an1p5kulbsn9fjt72n16t9n7f0%40group.calendar.google.com/public/basic.ics)
 
 
+## Inspiration
+
+What on earth inspired you to do this? [A lot of things, you can see them all right here. Enjoy!](http://chill.com/balupton/collection/bevry-hackathon)
+
 ## Comparison
 
 Can you please compare it to other incubators, hackathons and programs - so I know exactly what is different, and so I can make the best choice for myself. [Sounds like a great idea, so take a look at the Comparison Page for an up-to-date comparison with all the alternatives that we know about!](https://github.com/bevry/hackathon/wiki/Comparison)
 
-
-## Inspiration
-
-What on earth inspired you to do this? [A lot of things, you can see them all right here. Enjoy!](http://chill.com/balupton/collection/bevry-hackathon)
 
 ## Closing/Feedback
 
