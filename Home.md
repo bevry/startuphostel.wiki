@@ -70,7 +70,7 @@ The Bevry hackathon is a completely free hackathon, where the only expenses are 
 
 FANSTASTIC! Call us on skype at `bevryme` or email us at `hackathon@bevry.me` :-)
 
-You can also join the mailing list and discussion board by [joining the facebook group here](https://www.facebook.com/groups/175044625947969/)
+You can also join the mailing list and discussion board by [joining the facebook group here](https://www.facebook.com/groups/bevry.hackathon/)
 
 
 ## Schedule
