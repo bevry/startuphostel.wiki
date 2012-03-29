@@ -1,6 +1,7 @@
 Use this page to list anything related to the Bevry Hackathon, with a very brief description of its key differences.
 
 - [Bevry Hackathon](https://github.com/bevry/hackathon/wiki) - bali, focus on lifestyle, non stop, optional routine, unlimited people, free no contract, accommodation packages available
+- [Blue Seed](http://www.blueseed.co/) - international waters, focus on lifestyle, non stop, optional routine, unlimited people, free no contract, accommodation packages available
 - [HackerSchool](http://www.hackerschool.com/) - new york, focus on programming, 3 month blocks twice a year, semi-optional routine, limited to 25 experienced programmers, free with contract?, accommodation handled yourself
 - [Startup Workaway](http://startupworkaway.com/) - asia,  focus on lifestyle, 10 day blocks once a year, semi-optional routine, limited to 20 startups, $600+ tickets, accommodation packages available
 - [Appsterdam](http://www.appsterdam.com/) - amsterdam, focus on mobile apps, non stop, optional routine, unlimited people, free, accommodation handled yourself
