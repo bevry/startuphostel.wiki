@@ -2,7 +2,7 @@
 
 ### What is it?
 
-The Bevry's Startup Hostel is a 365 day a year hostel dedicated to startups. It's a place for like minded people to come together, in person, to hack on whatever they want together, while keeping there costs down and living like a king in an amazing holiday like environment.
+Bevry's Startup Hostel is a 365 day a year hostel dedicated to startups. It's a place for like minded people to come together, in person, to hack on whatever they want together, while keeping there costs down and living like a king in an amazing holiday like environment.
 
 ### Why should I do it?
 
