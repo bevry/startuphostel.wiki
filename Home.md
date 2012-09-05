@@ -1,3 +1,5 @@
+![Startup Hostel Logo](http://d.pr/i/ib2H+)
+
 ## FAQ
 
 ### What is it?
