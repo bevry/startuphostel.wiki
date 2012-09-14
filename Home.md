@@ -90,4 +90,4 @@ What on earth inspired you to do this? [A lot of things, you can see them all ri
 
 ## Comparison
 
-Can you please compare it to other incubators, hackathons and programs - so I know exactly what is different, and so I can make the best choice for myself. [Sounds like a great idea, so take a look at the Comparison Page for an up-to-date comparison with all the alternatives that we know about!](https://github.com/bevry/startup-hostel/wiki/Comparison)
+Can you please compare it to other incubators, hackathons and programs - so I know exactly what is different, and so I can make the best choice for myself. [Sounds like a great idea, so take a look at the Comparison Spreadsheet for an up-to-date comparison with all the alternatives that we know about!](https://docs.google.com/spreadsheet/ccc?key=0AqMqiLy7C3PhdC1pR2Q0dm9Ec0lwcnF0aFBQWVhwa3c)
