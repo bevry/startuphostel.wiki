@@ -1,13 +1,5 @@
 ![Startup Hostel Logo](http://d.pr/i/7aAF+)
 
-NEW! We've now teamed up with the Youth Hostel team to bring you the [New Startup Hostel](http://www.openideo.com/open/youth-employment/concepting/youthhostel/)! We're approaching the final stage of funding and could do with your support. In this next stage we have to prove that the project is commercially feasible, therefore if you're interested in backing the project in any of the following ways then be sure to post that on the [OpenIDEO Page](http://www.openideo.com/open/youth-employment/concepting/youthhostel/):
-- As a guest attending the startup hostels
-- As a business hosting trainings for the guests, or booking the facilities for their own staff, or even through recruitment of the guests.
-- As an event organiser or scenester wanting to use the facilities for your own stuff.
-- And perhaps even more we haven't thought about.
-
-We've also redone the [business model](https://docs.google.com/document/d/1wL8QPhOZPsn-gSEMLp-b1WDhx6aWewO9QFvkTTLvl9I/edit) to talk about what's in store, so well worth a read if you're serious about this.
-
 
 ## FAQ
 
@@ -79,9 +71,9 @@ The Bevry's Startup Hostel is a completely free hostel, where the only expenses 
 
 ## SIGN UP!
 
-FANSTASTIC! Call us on skype at `bevryme` or email us at `hostel@bevry.me` :-)
+FANSTASTIC! Email us at [join@startuphostel.org](mailto:join@startuphostel.org) and we'll get you on the list.
 
-You can also join the mailing list and discussion board by [joining the facebook group here](https://www.facebook.com/groups/bevry.hackathon/)
+You can also join our [facebook group here](https://www.facebook.com/groups/bevry.hackathon/)
 
 
 ## Inspiration
