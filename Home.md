@@ -71,9 +71,9 @@ The Bevry's Startup Hostel is a completely free hostel, where the only expenses 
 
 ## SIGN UP!
 
-FANSTASTIC! Email us at [join@startuphostel.org](mailto:join@startuphostel.org) and we'll get you on the list.
+Fantastic! The best way to proceed is filling out our [quick survey](http://startuphostel.org/survey) and if you want, you can also join our [Facebook Group](https://www.facebook.com/groups/bevry.hackathon/) to keep up to date and talk with others.
 
-You can also join our [facebook group here](https://www.facebook.com/groups/bevry.hackathon/)
+Want to email us? Our email address is: [us@startuphostel.org](mailto:us@startuphostel.org)
 
 
 ## Inspiration
