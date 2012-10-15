@@ -69,14 +69,14 @@ There are none, however we hope that you'd utilise the time to spread your knowl
 The Bevry's Startup Hostel is a completely free hostel, where the only expenses are your living expenses, expenses which we can handle for you in one of our purchasable packages. It runs 365 days a year, and anyone can attend, anyone can also run it in their own city and we can work together and collaborate on that. It is focused at hacking on things, creating things, and becoming the best people we can possibly be - in all areas of our life. It is planned to launch in Bali in later this year and hosted by Bevry. This is our dream, and we'd love if we could spend it with you!
 
 
-## SIGN UP!
+## Sign up!
 
 Fantastic! The best way to proceed is filling out our [quick survey](http://startuphostel.org/survey). In addition, you can also join our [Facebook Group](https://www.facebook.com/groups/bevry.hackathon/).
 
 Want to email us? Our address is: [us@startuphostel.org](mailto:us@startuphostel.org)
 
 
-## More Links
+## Around the web
 
 ### [OpenIDEO Challenge Winner](http://www.openideo.com/open/youth-employment/concepting/youthhostel/)
 We were one of the 6 winners of the OpenIDEO youth employment challenge. While no funding, it is great to have the idea validated by their panel of judges and the OpenIDEO community as a whole. 
