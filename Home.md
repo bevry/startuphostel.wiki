@@ -76,10 +76,21 @@ Fantastic! The best way to proceed is filling out our [quick survey](http://star
 Want to email us? Our address is: [us@startuphostel.org](mailto:us@startuphostel.org)
 
 
-## Inspiration
+## More Links
 
-What on earth inspired you to do this? [A lot of things, you can see them all right here. Enjoy!](http://chill.com/balupton/collection/startup-hostel)
+### [OpenIDEO Challenge Winner](http://www.openideo.com/open/youth-employment/concepting/youthhostel/)
+We were one of the 6 winners of the OpenIDEO youth employment challenge. While no funding, it is great to have the idea validated by their panel of judges and the OpenIDEO community as a whole. 
 
-## Comparison
+- Challenge Brief: http://www.openideo.com/open/youth-employment/brief.html 
+- Judging Recap: http://www.openideo.com/fieldnotes/openideo-team-notes/youth-employment-winning-concepts/ 
+- Our Entry: http://www.openideo.com/open/youth-employment/concepting/youthhostel/
 
-Can you please compare it to other incubators, hackathons and programs - so I know exactly what is different, and so I can make the best choice for myself. [Sounds like a great idea, so take a look at the Comparison Spreadsheet for an up-to-date comparison with all the alternatives that we know about!](https://docs.google.com/spreadsheet/ccc?key=0AqMqiLy7C3PhdC1pR2Q0dm9Ec0lwcnF0aFBQWVhwa3c)
+
+### [Angel List Profile](https://angel.co/startup-hostel)
+You can find and follow us on the popular startup listing website Angel List here: https://angel.co/startup-hostel
+
+### [Inspiration](http://chill.com/balupton/collection/startup-hostel)
+We maintain a listing of all the things that inspired us to do this here: http://chill.com/balupton/collection/startup-hostel
+
+### [Comparison](http://startuphostel.org/compare)
+We maintain a list of all similar things to the Startup Hostel here - http://startuphostel.org/compare - while there are a few similar things, we are the only one that we know of which is all year round and open to everyone :)
