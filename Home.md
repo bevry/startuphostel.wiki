@@ -71,12 +71,16 @@ The Bevry's Startup Hostel is a completely free hostel, where the only expenses 
 
 ## Sign up!
 
-Fantastic! The best way to proceed is filling out our [quick survey](http://startuphostel.org/survey). In addition, you can also join our [Facebook Group](https://www.facebook.com/groups/bevry.hackathon/).
+Fantastic! The best way to proceed is filling out our [quick survey](http://startuphostel.org/survey). Join our [Facebook Group](https://www.facebook.com/groups/bevry.hackathon/) and follow us on [Twitter](https://twitter.com/startuphostel).
 
 Want to email us? Our address is: [us@startuphostel.org](mailto:us@startuphostel.org)
 
 
 ## Around the web
+
+### [Twitter](https://twitter.com/startuphostel)
+
+### [Facebook Group](https://www.facebook.com/groups/bevry.hackathon/)
 
 ### [OpenIDEO Challenge Winner](http://www.openideo.com/open/youth-employment/concepting/youthhostel/)
 We were one of the 6 winners of the OpenIDEO youth employment challenge. While no funding, it is great to have the idea validated by their panel of judges and the OpenIDEO community as a whole. 
