@@ -3,6 +3,7 @@
 - http://www.baliexpat.com/ seems good
 - http://www.expat.or.id/info/bali.html good resources for bali expats
 - http://wagefreedom.com/bali-expat/ humorous pros about being a bali expat
+- http://balipod.com/costs-living-bali-f20/cost-living-family-bali-t5789.html info on costs
 
 ## Visas
 
@@ -37,4 +38,3 @@ How to get about...
 ### Optical
 
 ### Emergency
-
