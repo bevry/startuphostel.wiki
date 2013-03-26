@@ -17,7 +17,7 @@
 		- No visa required for 4 months
 		- Exit ticket	may not be required?
 - Northern Hemisphere
-	 - India
+	- India
 		- $95 for 6 month multiple entry visa via consulate
 		- Exit ticket may not be required?
 	- Thailand
