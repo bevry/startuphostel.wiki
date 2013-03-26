@@ -22,3 +22,4 @@
 ## Airbnb
 
 - https://www.airbnb.com.au/wishlists/5390230
+- https://www.airbnb.com.au/wishlists/8736404
