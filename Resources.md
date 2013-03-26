@@ -24,7 +24,7 @@
 		- No visa required for 30 days
 		- Exit ticket is required?
 	- Vietnam
-		- 30 day single entry visa via consulate
+		- $65 for 30 day single entry visa via consulate
 		- Exit ticket is required?
 
 ## Tax
