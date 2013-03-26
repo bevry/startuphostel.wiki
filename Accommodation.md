@@ -17,3 +17,7 @@
 
 - Food: Pizza Bagus - http://www.pizzabagus.com
 - Food: Taco Casa - http://tacocasabali.com/
+
+
+### Fiji
+
