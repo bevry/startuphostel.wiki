@@ -7,11 +7,16 @@
 
 ## Visas
 
-Visa information will go here
+- Bali
+  - $25 for 30 day single-entry visa via arrival, can be extended once to 60 days total once arrived
+  - $60 for 30 day single-entry visa via consulate, can be extended twice to 180 days total once arrived
+- Fiji
+  - No visa required for 6 months
+- India
+  - $95 for 6 month multiple entry visa via consulate
 
 
 ## Tax
-
 
 
 ## Flights
