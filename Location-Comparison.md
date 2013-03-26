@@ -1,4 +1,6 @@
-## Bali
+## Southern Hemisphere
+
+### Bali
 
 - Developing Country
   - inside popular districts you will be hustled a lot for purchasing things (if you are new there / do not speak indonesian)
@@ -19,7 +21,7 @@
 - Flights
   - San Fran: http://adioso.com/us/san-francisco-california-to-denpasar-id-august-return-between-25-and-30-days-later
 
-## Fiji
+### Fiji
 
 - Visas
   - No visa requirements for up to 4 months
@@ -33,7 +35,7 @@
 - Flights
   - San Fran: http://adioso.com/us/san-francisco-california-to-lautoka-fj-august-return-between-25-and-30-days-later?date_to_show=2013-08-16
 
-## Panama
+### Panama
 
 - Developed Country
   - caters towards expats and their businesses quite well
