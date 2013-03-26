@@ -54,3 +54,21 @@
   - short travel times for Americans
   - rest of the world short travel times
 - Existing expat community, emerging/unknown startup community
+
+### Seychelles
+
+### Madagascar
+
+- Flights
+  - Ridiculously expensive
+
+## Northern Hemisphere
+
+### Chang Mai, Thailand
+
+### Krabi, Thailand
+
+### Goa, India
+
+### Vietnam
+
