@@ -18,10 +18,11 @@ Visa information will go here
 
 The major airport in Bali is Denpasar (DPS), Kuta is a 10-20 minute ride, with Denpasar an hour.
 
-You can book flights from:
+Great places for flight booking:
 
-- [StaTravel](http://www.statravel.com.au/) best for Australians
-- [AirAsia](http://www.airasia.com/th/en/home.page) best for Asians
+- [Adioso](http://adioso.com/)
+- [StaTravel](http://www.statravel.com.au/)
+- [AirAsia](http://www.airasia.com/th/en/home.page)
 
 
 ## Transportation
