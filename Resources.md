@@ -10,11 +10,15 @@
 - Bali
   - $25 for 30 day single-entry visa via arrival, can be extended once to 60 days total once arrived
   - $60 for 30 day single-entry visa via consulate, can be extended twice to 180 days total once arrived
+  - Exit ticket must be provided
 - Fiji
-  - No visa required for 6 months
+  - No visa required for 4 months
+  - Exit ticket must be provided
 - India
   - $95 for 6 month multiple entry visa via consulate
-
+- Thailand
+  - No visa required for 30 days
+  - Exit ticket must be provided
 
 ## Tax
 
