@@ -20,6 +20,7 @@
   - 60 day social visa ($60) can be acquired via indonesian consulate before you arrive, can be extended up to 180 days once you are inside indonesia - will involve cancelling original out flight, and booking a new one - pain in the ass
 - Flights
   - San Fran: http://adioso.com/us/san-francisco-california-to-denpasar-id-august-return-between-25-and-30-days-later
+  - Sydney: http://adioso.com/au/syd-to-dps-august-return-between-25-and-30-days-later
 
 ### Fiji
 
@@ -34,6 +35,7 @@
   - http://www.youtube.com/watch?v=0FSyILBiv6w
 - Flights
   - San Fran: http://adioso.com/us/san-francisco-california-to-lautoka-fj-august-return-between-25-and-30-days-later?date_to_show=2013-08-16
+  - Sydney: http://adioso.com/au/syd-to-lautoka-fj-august-return-between-25-and-30-days-later
 
 ### Panama
 
