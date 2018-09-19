@@ -1,8 +1,9 @@
 [![Startup Hostel Logo](https://rawgit.com/bevry/designs/master/startup-hostel/avatar/logo.png)](http://startuphostel.org)
 
-## Website
-
-[Go to our new website!](http://startuphostel.org)
+- [Read the Pitch](https://github.com/bevry/startuphostel/wiki/Pitch)
+- [Read the Business Plan](http://www.openideo.com/open/youth-employment/concepting/youthhostel/)
+- [Register](https://bevry.wufoo.com/forms/startup-hostel-survey/)
+- [Follow us on Twitter](https://twitter.com/StartupHostel)
 
 
 ## Around the web
@@ -17,7 +18,6 @@ We were one of the 6 winners of the OpenIDEO youth employment challenge. While n
 - Challenge Brief: http://www.openideo.com/open/youth-employment/brief.html 
 - Judging Recap: http://www.openideo.com/fieldnotes/openideo-team-notes/youth-employment-winning-concepts/ 
 - Our Entry: http://www.openideo.com/open/youth-employment/concepting/youthhostel/
-
 
 ### [Angel List Profile](https://angel.co/startup-hostel)
 You can find and follow us on the popular startup listing website Angel List here: https://angel.co/startup-hostel
