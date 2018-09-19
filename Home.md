@@ -1,9 +1,9 @@
 [![Startup Hostel Logo](https://rawgit.com/bevry/designs/master/startup-hostel/avatar/logo.png)](http://startuphostel.org)
 
-- [Read the Pitch](https://github.com/bevry/startuphostel/wiki/Pitch)
-- [Read the Business Plan](http://www.openideo.com/open/youth-employment/concepting/youthhostel/)
-- [Register](https://bevry.wufoo.com/forms/startup-hostel-survey/)
-- [Follow us on Twitter](https://twitter.com/StartupHostel)
+1. [Read the Pitch](https://github.com/bevry/startuphostel/wiki/Pitch)
+2. [Read the Business Plan](http://www.openideo.com/open/youth-employment/concepting/youthhostel/)
+3. [Register](https://bevry.wufoo.com/forms/startup-hostel-survey/)
+4. [Follow us on Twitter](https://twitter.com/StartupHostel)
 
 
 ## Around the web
@@ -25,5 +25,5 @@ You can find and follow us on the popular startup listing website Angel List her
 ### [Inspiration](http://chill.com/balupton/collection/startup-hostel)
 We maintain a listing of all the things that inspired us to do this here: http://chill.com/balupton/collection/startup-hostel
 
-### [Comparison](http://startuphostel.org/compare)
-We maintain a list of all similar things to the Startup Hostel here - http://startuphostel.org/compare - while there are a few similar things, we are the only one that we know of which is all year round and open to everyone :)
+### [Comparison](https://docs.google.com/spreadsheet/ccc?key=0AqMqiLy7C3PhdC1pR2Q0dm9Ec0lwcnF0aFBQWVhwa3c)
+We maintain a list of all similar things to the Startup Hostel, while there are a few similar things, we are the only one that we know of which is all year round and open to everyone :)
