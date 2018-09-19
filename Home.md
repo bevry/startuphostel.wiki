@@ -10,8 +10,6 @@
 
 ### [Twitter](https://twitter.com/startuphostel)
 
-### [Facebook Group](https://www.facebook.com/groups/bevry.hackathon/)
-
 ### [OpenIDEO Challenge Winner](http://www.openideo.com/open/youth-employment/concepting/youthhostel/)
 We were one of the 6 winners of the OpenIDEO youth employment challenge. While no funding, it is great to have the idea validated by their panel of judges and the OpenIDEO community as a whole. 
 
