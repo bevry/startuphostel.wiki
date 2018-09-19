@@ -1,4 +1,4 @@
-[![Startup Hostel Logo](http://d.pr/i/7aAF+)](http://startuphostel.org)
+[![Startup Hostel Logo](https://rawgit.com/bevry/designs/master/startup-hostel/avatar/logo.png)](http://startuphostel.org)
 
 ## Website
 
