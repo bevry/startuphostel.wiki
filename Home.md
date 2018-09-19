@@ -1,4 +1,4 @@
-[![Startup Hostel Logo](https://rawgit.com/bevry/designs/master/startup-hostel/avatar/logo.png)](http://startuphostel.org)
+[![Startup Hostel Logo](https://rawgit.com/bevry/designs/master/startup-hostel/avatar/logo.png)](https://github.com/bevry/startuphostel/wiki/Pitch)
 
 1. [Read the Pitch](https://github.com/bevry/startuphostel/wiki/Pitch)
 2. [Read the Business Plan](http://www.openideo.com/open/youth-employment/concepting/youthhostel/)
