@@ -22,8 +22,5 @@ We were one of the 6 winners of the OpenIDEO youth employment challenge. While n
 ### [Angel List Profile](https://angel.co/startup-hostel)
 You can find and follow us on the popular startup listing website Angel List here: https://angel.co/startup-hostel
 
-### [Inspiration](http://chill.com/balupton/collection/startup-hostel)
-We maintain a listing of all the things that inspired us to do this here: http://chill.com/balupton/collection/startup-hostel
-
 ### [Comparison](https://docs.google.com/spreadsheet/ccc?key=0AqMqiLy7C3PhdC1pR2Q0dm9Ec0lwcnF0aFBQWVhwa3c)
 We maintain a list of all similar things to the Startup Hostel, while there are a few similar things, we are the only one that we know of which is all year round and open to everyone :)
